@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+.npm/
+
+# Wrangler
+.wrangler/
+.dev.vars
+
+# Screenshot artifacts
+*.png
+!favicon*.png
+
+# OS
+Thumbs.db
