@@ -3,14 +3,14 @@
 (function() {
   'use strict';
 
-  // ===== 数据配置（可手动更新数据源） =====
+  // ===== 数据配置 =====
   const DATA = {
-    version: 'v1.0',
+    version: 'v2.0',
     updateDate: '2026-07-21',
     stats: [
-      { id: 'revenue', label: '全年营业收入', target: 8040, suffix: ' 亿', unit: '元', change: '+3.46%', trend: 'up' },
-      { id: 'profit',  label: '归母净利润', target: 326,  suffix: ' 亿', unit: '元', change: '-19%',    trend: 'down' },
-      { id: 'rnd',     label: '研发投入',  target: 634,  suffix: ' 亿', unit: '元', change: '占营收 7.9%', trend: 'up' },
+      { id: 'revenue', label: '全年营业收入', target: 8039.65, suffix: ' 亿', unit: '元', change: 'YoY +3.46%', trend: 'up' },
+      { id: 'profit',  label: '归母净利润', target: 326.19,  suffix: ' 亿', unit: '元', change: 'YoY -19%',    trend: 'down' },
+      { id: 'rnd',     label: '研发投入',  target: 634,  suffix: ' 亿', unit: '元', change: '占营收 7.89%', trend: 'up' },
       { id: 'cash',    label: '现金储备',  target: 1678, suffix: ' 亿', unit: '元', change: 'ESG AA', trend: 'up' },
       { id: 'sales',   label: '汽车销量',  target: 460,  suffix: ' 万', unit: '辆', change: '首入全球前五', trend: 'up' },
       { id: 'export',  label: '海外销量',  target: 105,  suffix: ' 万', unit: '辆', change: '同比 +145%', trend: 'up' },
@@ -22,6 +22,8 @@
   // ===== 数据版本号显示 =====
   const versionEl = document.getElementById('reportVersion');
   if (versionEl) versionEl.textContent = `${DATA.version} · ${DATA.updateDate}`;
+  const versionEl2 = document.getElementById('reportVersionFooter');
+  if (versionEl2) versionEl2.textContent = `${DATA.version} · ${DATA.updateDate}`;
 
   // ===== 数字滚动动画 =====
   function animateNumber(el) {
@@ -31,7 +33,7 @@
     const duration = 1800;
     const start = performance.now();
     const isFloat = target % 1 !== 0;
-    const ease = t => 1 - Math.pow(1 - t, 3); // easeOutCubic
+    const ease = t => 1 - Math.pow(1 - t, 3);
 
     function tick(now) {
       const progress = Math.min(1, (now - start) / duration);
@@ -43,7 +45,7 @@
   }
 
   function initCounters() {
-    const counters = document.querySelectorAll('.stat-num');
+    const counters = document.querySelectorAll('.stat-num, .detail-value[data-target]');
     const io = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -58,7 +60,7 @@
   // ===== 渐入动画 =====
   function initFadeIn() {
     const elements = document.querySelectorAll(
-      '.business-card, .tech-card, .sotp-card, .risk-card, .verdict-card, .timeline-item, .stat-card'
+      '.business-card, .tech-card, .sotp-card, .risk-card, .verdict-card, .timeline-item, .stat-card, .detail-card, .block, .side-card, .detail-grid > *'
     );
     elements.forEach(el => el.classList.add('fade-in'));
     const io = new IntersectionObserver((entries) => {
@@ -116,22 +118,6 @@
     sections.forEach(s => io.observe(s));
   }
 
-  // ===== 导航滚动效果 =====
-  function initNavScroll() {
-    const nav = document.querySelector('.nav');
-    if (!nav) return;
-    let lastY = 0;
-    window.addEventListener('scroll', () => {
-      const y = window.scrollY;
-      if (y > 100) {
-        nav.style.boxShadow = '0 2px 8px rgba(0,0,0,0.06)';
-      } else {
-        nav.style.boxShadow = 'none';
-      }
-      lastY = y;
-    });
-  }
-
   // ===== 启动 =====
   document.addEventListener('DOMContentLoaded', () => {
     initCounters();
@@ -139,7 +125,6 @@
     initMobileMenu();
     initBackTop();
     initNavHighlight();
-    initNavScroll();
     console.log('BYD Deep Dive Report v' + DATA.version + ' · Loaded');
   });
 })();

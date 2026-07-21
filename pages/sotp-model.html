@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOTP 估值模型 · 比亚迪</title>
+  <link rel="stylesheet" href="../assets/main.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <span class="brand-mark">BYD</span>
+        <span class="brand-text">深度分析</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html#dashboard">核心数据</a>
+        <a href="../index.html#businesses">业务版图</a>
+        <a href="../index.html#sotp">SOTP 估值</a>
+        <a href="../index.html#risk">风险</a>
+        <a href="financials.html">财务</a>
+        <a href="sotp-model.html" style="color: var(--accent);">估值模型</a>
+      </div>
+      <button class="nav-toggle"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="breadcrumb"><a href="../index.html">首页</a> · SOTP 估值模型</div>
+      <h1>SOTP 估值模型</h1>
+      <p class="lead">把比亚迪拆成 4 块业务，每块单独估值后加总。每块业务有独立假设 + 敏感性分析 + 可比公司锚定。</p>
+      <div class="meta-row">
+        <span>基准日：<strong>2026-07-21</strong></span>
+        <span>当前市值：<strong>约 9,000 亿</strong></span>
+        <span>SOTP 区间：<strong>12,000-18,500 亿</strong></span>
+        <span>上涨空间：<strong>+33% ~ +105%</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">01 · 总览</div>
+        <h2 class="section-title">SOTP 估值：12,000 - 18,500 亿</h2>
+        <p class="section-sub">基于 2026 预测利润 + 行业可比 PE 区间，分别对 4 大业务估值后加总</p>
+      </div>
+
+      <div class="sotp-grid">
+        <div class="sotp-card">
+          <div class="sotp-num">5,500-7,500</div>
+          <div class="sotp-label">汽车业务</div>
+          <div class="sotp-pct">占 SOTP 45%</div>
+          <div class="sotp-note">全球主机厂冠军 · 现金牛底盘 · 锚定理想 PE 20-25×</div>
+        </div>
+        <div class="sotp-card">
+          <div class="sotp-num">3,000-4,000</div>
+          <div class="sotp-label">动力电池</div>
+          <div class="sotp-pct">占 SOTP 22%</div>
+          <div class="sotp-note">外供出货量第二 · 锚定宁德 PE 18-22×</div>
+        </div>
+        <div class="sotp-card">
+          <div class="sotp-num">2,000-3,500</div>
+          <div class="sotp-label">智能驾驶</div>
+          <div class="sotp-pct">占 SOTP 20%</div>
+          <div class="sotp-note">隐藏价值 · 三维度估算 · 锚定禾赛/速腾/华为车 BU</div>
+        </div>
+        <div class="sotp-card">
+          <div class="sotp-num">1,500-2,500</div>
+          <div class="sotp-label">储能业务</div>
+          <div class="sotp-pct">占 SOTP 13%</div>
+          <div class="sotp-note">全球第一 · 锚定特斯拉储能/派能科技 PE 20-25×</div>
+        </div>
+      </div>
+
+      <div class="sotp-total">
+        <div class="sotp-total-label">SOTP 总计</div>
+        <div class="sotp-total-num">12,000 ~ 18,500 <span>亿元</span></div>
+        <div class="sotp-total-vs">隐含上涨空间 33% — 105% · 中位数 65%</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">02 · 业务 1 · 汽车</div>
+        <h2 class="section-title">汽车业务：5,500 - 7,500 亿（45%）</h2>
+        <p class="section-sub">全球第一大主机厂 · 销量 460 万 · 但 ASP 仅 14 万 · 估值需折让特斯拉</p>
+      </div>
+
+      <div class="block">
+        <div class="block-title">关键假设</div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>项目</th>
+              <th class="num">数值</th>
+              <th>说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2026E 销量（万辆）</td>
+              <td class="num">512</td>
+              <td>东吴证券预测 · 国内 356 + 海外 156</td>
+            </tr>
+            <tr>
+              <td>2026E ASP（万元）</td>
+              <td class="num">14.5</td>
+              <td>国内 13.5 + 海外 18（海外溢价 33%）</td>
+            </tr>
+            <tr>
+              <td>2026E 营收（亿元）</td>
+              <td class="num">7,420</td>
+              <td>512 × 14.5 万</td>
+            </tr>
+            <tr>
+              <td>毛利率</td>
+              <td class="num">20.5%</td>
+              <td>持平 2025 · 海外占比提升后回稳</td>
+            </tr>
+            <tr>
+              <td>2026E 净利润（亿元）</td>
+              <td class="num">280-320</td>
+              <td>假设净利率 3.8-4.3%</td>
+            </tr>
+            <tr>
+              <td>锚定 PE（可比）</td>
+              <td class="num">20-25×</td>
+              <td>理想 25× / 长城 18× / 吉利 17× / 特斯拉 90×（上界）</td>
+            </tr>
+            <tr>
+              <td>折让</td>
+              <td class="num">10-15%</td>
+              <td>海外利润未充分释放 · 智驾估值未单列</td>
+            </tr>
+            <tr>
+              <td>调整 PE</td>
+              <td class="num">18-22×</td>
+              <td>采用区间</td>
+            </tr>
+            <tr>
+              <td><strong>估值（亿元）</strong></td>
+              <td class="num hi"><strong>5,040-7,040</strong></td>
+              <td>280×18 - 320×22</td>
+            </tr>
+            <tr>
+              <td><strong>本报告采用</strong></td>
+              <td class="num hi"><strong>5,500-7,500</strong></td>
+              <td>含商用车 + 售后 + 出行服务等小业务</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="side-card" style="margin-top: 24px;">
+        <h4>可比公司 PE 参考</h4>
+        <p>· 特斯拉 (TSLA.O) · TTM 80-100× · 2026E 60-80×</p>
+        <p>· 理想 (LI.O) · TTM 25× · 2026E 18-22×</p>
+        <p>· 蔚来 (NIO.N) · 亏损 · PS 1.0-1.5×</p>
+        <p>· 小鹏 (XPEV.N) · 亏损 · PS 1.5-2.0×</p>
+        <p>· 长城汽车 (601633.SH) · 2026E 16-18×</p>
+        <p>· 吉利汽车 (0175.HK) · 2026E 15-18×</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">03 · 业务 2 · 动力电池</div>
+        <h2 class="section-title">动力电池：3,000 - 4,000 亿（22%）</h2>
+        <p class="section-sub">自供 + 外供双轮 · 全球第二 · 二代刀片产品力领先</p>
+      </div>
+
+      <div class="block">
+        <div class="block-title">关键假设</div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>项目</th>
+              <th class="num">数值</th>
+              <th>说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025 装机量（GWh）</td>
+              <td class="num">258</td>
+              <td>动力 + 储能合并</td>
+            </tr>
+            <tr>
+              <td>2026E 装机量（GWh）</td>
+              <td class="num">320-360</td>
+              <td>汽车销量增 + 外供扩张</td>
+            </tr>
+            <tr>
+              <td>外供比例</td>
+              <td class="num">15-20%</td>
+              <td>已向多家国际主流车企供货</td>
+            </tr>
+            <tr>
+              <td>ASP（元/Wh）</td>
+              <td class="num">0.5</td>
+              <td>含储能混合 · 动力约 0.6 · 储能 0.4</td>
+            </tr>
+            <tr>
+              <td>2026E 营收（亿元）</td>
+              <td class="num">1,800-2,100</td>
+              <td>320GWh × 0.55 元/Wh</td>
+            </tr>
+            <tr>
+              <td>毛利率</td>
+              <td class="num">22-25%</td>
+              <td>外供 ASP 高于自供</td>
+            </tr>
+            <tr>
+              <td>净利润（亿元）</td>
+              <td class="num">160-200</td>
+              <td>动力电池业务净利润</td>
+            </tr>
+            <tr>
+              <td>锚定 PE</td>
+              <td class="num">18-22×</td>
+              <td>宁德时代 2026E 18-22× · 派能 30×+</td>
+            </tr>
+            <tr>
+              <td>折让</td>
+              <td class="num">10%</td>
+              <td>外供占比小 · 主要为自供</td>
+            </tr>
+            <tr>
+              <td><strong>估值（亿元）</strong></td>
+              <td class="num hi"><strong>2,880-3,960</strong></td>
+              <td>160×18 - 200×22</td>
+            </tr>
+            <tr>
+              <td><strong>本报告采用</strong></td>
+              <td class="num hi"><strong>3,000-4,000</strong></td>
+              <td>含外供客户增长溢价</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">04 · 业务 3 · 智能驾驶</div>
+        <h2 class="section-title">智能驾驶：2,000 - 3,500 亿（20%·隐藏价值）</h2>
+        <p class="section-sub">三维度估值：保有量 × ARPU / 算法公司 PE / 数据资产</p>
+      </div>
+
+      <div class="block">
+        <div class="block-title">三维度估值（取交集）</div>
+
+        <div style="margin: 16px 0 24px;">
+          <div class="block-sub" style="font-weight:700;color:var(--primary);">维度 1：智驾订阅 ARPU 法</div>
+          <table class="data-table">
+            <tbody>
+              <tr><td>2026E 保有量（万）</td><td class="num">500+</td></tr>
+              <tr><td>激活率</td><td class="num">94%</td></tr>
+              <tr><td>付费订阅率（高阶）</td><td class="num">15-25%</td></tr>
+              <tr><td>月费（元/月）</td><td class="num">200-400</td></tr>
+              <tr><td>2026E 智驾订阅营收（亿）</td><td class="num">170-560</td></tr>
+              <tr><td>按 SaaS 15-25× PS 估值（亿元）</td><td class="num hi">2,500-14,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin: 24px 0;">
+          <div class="block-sub" style="font-weight:700;color:var(--primary);">维度 2：算法公司 PE 锚定</div>
+          <table class="data-table">
+            <tbody>
+              <tr><td>禾赛科技 (HSAI.O)</td><td class="num">2026E 35-40×</td></tr>
+              <tr><td>速腾聚创 (2498.HK)</td><td class="num">2026E 30-40×</td></tr>
+              <tr><td>地平线 (9660.HK)</td><td class="num">2026E 60-80×</td></tr>
+              <tr><td>Mobileye (MBLY.O)</td><td class="num">2026E 25-35×</td></tr>
+              <tr><td>Momenta (待上市)</td><td class="num">传闻 30-50×</td></tr>
+              <tr><td>采用锚定 PE</td><td class="num">25-40×</td></tr>
+              <tr><td>2026E 智驾净利（亿元）</td><td class="num">60-100</td></tr>
+              <tr><td>估值（亿元）</td><td class="num hi">1,500-4,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin: 24px 0 0;">
+          <div class="block-sub" style="font-weight:700;color:var(--primary);">维度 3：数据资产 + 平台价值</div>
+          <ul class="block-list">
+            <li><span class="lbl">日数据量（2.1 亿公里）</span><span class="val">~3PB/年</span></li>
+            <li><span class="lbl">相当于特斯拉 7%（特斯拉 30 亿 km/日）</span><span class="val">~7%</span></li>
+            <li><span class="lbl">数据资产估值（按训练模型市场）</span><span class="val">500-1,000 亿</span></li>
+            <li><span class="lbl">Robotaxi 平台价值（远期）</span><span class="val">1,000-2,000 亿</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-icon">⚖</div>
+        <div class="callout-text">
+          <strong>估值取交集：2,000 - 3,500 亿</strong><br>
+          · 维度 1 上界过高（含完整 SaaS 化假设）· 维度 2 中位 2,500-3,000 亿 · 维度 3 含长期溢价<br>
+          · 当前市场对智驾估值偏保守，3 年后若独立融资/分拆，价值或上修 50-100%
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">05 · 业务 4 · 储能</div>
+        <h2 class="section-title">储能：1,500 - 2,500 亿（13%·全球第一）</h2>
+        <p class="section-sub">超越特斯拉 · 沙特 12.5 GWh · 14.5 MWh 浩瀚系统</p>
+      </div>
+
+      <div class="block">
+        <div class="block-title">关键假设</div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>项目</th>
+              <th class="num">数值</th>
+              <th>说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025 出货（GWh）</td>
+              <td class="num">60+</td>
+              <td>全球第一 · 越特斯拉 46.7 GWh</td>
+            </tr>
+            <tr>
+              <td>2026E 出货（GWh）</td>
+              <td class="num">100-130</td>
+              <td>沙特 12.5GWh + 智利 3GWh + 欧洲 30GWh + 国内</td>
+            </tr>
+            <tr>
+              <td>ASP（元/Wh）</td>
+              <td class="num">0.85</td>
+              <td>集成系统价 · 远高于电池芯</td>
+            </tr>
+            <tr>
+              <td>2026E 营收（亿元）</td>
+              <td class="num">850-1,100</td>
+              <td>100GWh × 0.85 元/Wh</td>
+            </tr>
+            <tr>
+              <td>毛利率</td>
+              <td class="num">25-28%</td>
+              <td>海外占比高 + 规模效应</td>
+            </tr>
+            <tr>
+              <td>净利润（亿元）</td>
+              <td class="num">65-90</td>
+              <td>高毛利 + 垂直整合优势</td>
+            </tr>
+            <tr>
+              <td>锚定 PE</td>
+              <td class="num">20-25×</td>
+              <td>派能科技 30×+ · 阳光电源 20× · Tesla 储能 30×</td>
+            </tr>
+            <tr>
+              <td>折让</td>
+              <td class="num">10%</td>
+              <td>储能业务独立性未完全显化</td>
+            </tr>
+            <tr>
+              <td><strong>估值（亿元）</strong></td>
+              <td class="num hi"><strong>1,300-2,025</strong></td>
+              <td>65×20 - 90×25</td>
+            </tr>
+            <tr>
+              <td><strong>本报告采用</strong></td>
+              <td class="num hi"><strong>1,500-2,500</strong></td>
+              <td>含海外溢价 + 长期大单溢价</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">06 · 敏感性</div>
+        <h2 class="section-title">敏感性分析：3 维度 6 情景</h2>
+        <p class="section-sub">乐观/中性/悲观 × 销量/毛利/估值倍数 交叉</p>
+      </div>
+
+      <div class="block">
+        <div class="block-title">SOTP 敏感性矩阵（亿元）</div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>情景 \ 业务</th>
+              <th class="num">汽车</th>
+              <th class="num">电池</th>
+              <th class="num">智驾</th>
+              <th class="num">储能</th>
+              <th class="num">总计</th>
+              <th class="num">上涨空间</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>悲观（销量-10%，毛利-1pct，PE 下 20%）</td>
+              <td class="num">4,400</td>
+              <td class="num">2,400</td>
+              <td class="num">1,600</td>
+              <td class="num">1,200</td>
+              <td class="num">9,600</td>
+              <td class="num">+7%</td>
+            </tr>
+            <tr>
+              <td>中性偏低（销量-5%，毛利-0.5pct，PE 下 10%）</td>
+              <td class="num">4,950</td>
+              <td class="num">2,700</td>
+              <td class="num">1,800</td>
+              <td class="num">1,350</td>
+              <td class="num">10,800</td>
+              <td class="num">+20%</td>
+            </tr>
+            <tr style="background: rgba(217,4,41,0.05);">
+              <td><strong>中性（基准）</strong></td>
+              <td class="num hi">5,500-7,500</td>
+              <td class="num hi">3,000-4,000</td>
+              <td class="num hi">2,000-3,500</td>
+              <td class="num hi">1,500-2,500</td>
+              <td class="num hi">12,000-17,500</td>
+              <td class="num hi">+33% - +94%</td>
+            </tr>
+            <tr>
+              <td>中性偏高（销量+5%，毛利+0.5pct，PE 上 10%）</td>
+              <td class="num">7,150</td>
+              <td class="num">3,800</td>
+              <td class="num">3,000</td>
+              <td class="num">2,100</td>
+              <td class="num">16,050</td>
+              <td class="num">+78%</td>
+            </tr>
+            <tr>
+              <td>乐观（销量+10%，毛利+1pct，PE 上 20%）</td>
+              <td class="num">8,250</td>
+              <td class="num">4,400</td>
+              <td class="num">3,800</td>
+              <td class="num">2,500</td>
+              <td class="num">18,950</td>
+              <td class="num">+111%</td>
+            </tr>
+            <tr>
+              <td>极乐观（智驾独立分拆，参考禾赛+地平线）</td>
+              <td class="num">7,500</td>
+              <td class="num">4,000</td>
+              <td class="num">5,000</td>
+              <td class="num">2,800</td>
+              <td class="num">19,300</td>
+              <td class="num">+114%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <div class="callout-icon">★</div>
+        <div class="callout-text">
+          <strong>结论：</strong>中性情景下 SOTP 12,000-17,500 亿，对应 33-94% 上涨空间。
+          悲观情景下仍有 +7% 空间。乐观情景则翻倍。
+          关键变量是<strong>海外销量</strong>和<strong>智驾独立估值何时显化</strong>。
+        </div>
+      </div>
+
+      <p class="source">数据来源：作者测算（基于各业务可比公司 PE 区间 + 业务收入拆分 + 行业研报参考）· 中信证券 / 汇丰研究 / 麦格理 · 36Kr / 财联社</p>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    <div class="container">
+      <div class="page-footer-inner">
+        <a href="financials.html" class="back-home">← 财务深度</a>
+        <span>SOTP 估值模型 · v2.0</span>
+        <a href="storage.html" class="next-page">储能业务详情 →</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top">↑</button>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

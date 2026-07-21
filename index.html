@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>比亚迪（BYD）深度分析 · 2026</title>
-  <meta name="description" content="比亚迪深度价值分析报告：从电池厂到全球能源科技集团的转型、5 大核心技术、SOTP 估值、风险与机会。">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="比亚迪深度价值分析报告：8大模块、4业务SOTP估值、6大业务深度拆解、3年财务趋势。">
+  <link rel="stylesheet" href="assets/main.css">
 </head>
 <body>
   <!-- 顶部导航 -->
   <nav class="nav">
     <div class="nav-inner">
-      <a href="#hero" class="nav-brand">
+      <a href="index.html" class="nav-brand">
         <span class="brand-mark">BYD</span>
-        <span class="brand-text">深度分析</span>
+        <span class="brand-text">深度分析 v2</span>
       </a>
       <div class="nav-links">
         <a href="#dashboard">核心数据</a>
@@ -23,6 +23,7 @@
         <a href="#sotp">SOTP 估值</a>
         <a href="#risk">风险</a>
         <a href="#verdict">投资观点</a>
+        <a href="pages/financials.html" style="color: var(--accent);">📊 详细</a>
       </div>
       <button class="nav-toggle" aria-label="menu">
         <span></span><span></span><span></span>
@@ -30,15 +31,15 @@
     </div>
   </nav>
 
-  <!-- Hero 区 -->
+  <!-- Hero -->
   <section id="hero" class="hero">
     <div class="hero-bg"></div>
     <div class="hero-inner">
       <div class="hero-tag">DEEP VALUE INVESTING ANALYSIS · 2026</div>
       <h1 class="hero-title">比亚迪</h1>
-      <div class="hero-subtitle">从电池厂到科技巨头</div>
+      <div class="hero-subtitle">从电池厂到全球能源科技集团</div>
       <div class="hero-points">
-        <span>二代刀片</span><span>兆瓦闪充</span><span>储能 No.1</span><span>天神之眼</span><span>全球化</span>
+        <span>二代刀片</span><span>兆瓦闪充</span><span>储能 No.1</span><span>天神之眼</span><span>全球 119 国</span>
       </div>
       <div class="hero-meta">
         <div class="meta-item">
@@ -47,11 +48,11 @@
         </div>
         <div class="meta-item">
           <div class="meta-label">数据截止</div>
-          <div class="meta-value" id="dataDate">2025-12 / 2026-Q1</div>
+          <div class="meta-value" id="dataDate">2025 年报 / 2026 Q1</div>
         </div>
         <div class="meta-item">
           <div class="meta-label">报告版本</div>
-          <div class="meta-value" id="reportVersion">v1.0 · 2026-07</div>
+          <div class="meta-value" id="reportVersion">v2.0 · 2026-07</div>
         </div>
         <div class="meta-item">
           <div class="meta-label">当前评级</div>
@@ -71,59 +72,122 @@
       <div class="section-head">
         <div class="section-tag">01 · 核心数据</div>
         <h2 class="section-title">2025 年关键经营指标</h2>
-        <p class="section-sub">"增收不增利"是 2025 年的战略阵痛——为 5 个拐点同时砸下窗口期</p>
+        <p class="section-sub">"增收不增利"是 2025 年的战略阵痛——为 5 个拐点同时砸下窗口期。Q1 净利 +100% 创历史,Q2-Q3 承压,Q4 修复</p>
       </div>
 
       <div class="stat-grid">
         <div class="stat-card stat-primary">
           <div class="stat-label">全年营业收入</div>
-          <div class="stat-num" data-target="8040" data-suffix=" 亿">0</div>
-          <div class="stat-unit">元</div>
-          <div class="stat-change up">YoY +3.46%</div>
+          <div class="stat-num" data-target="8039.65" data-suffix=" 亿">0</div>
+          <div class="stat-unit">元 · YoY +3.46%</div>
+          <div class="stat-change up">境内 4932 亿 · 境外 3107 亿 (+40%)</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">归母净利润</div>
-          <div class="stat-num" data-target="326" data-suffix=" 亿">0</div>
-          <div class="stat-unit">元</div>
-          <div class="stat-change down">YoY -19%</div>
+          <div class="stat-num" data-target="326.19" data-suffix=" 亿">0</div>
+          <div class="stat-unit">元 · YoY -19%</div>
+          <div class="stat-change down">日均净赚约 8930 万</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">研发投入</div>
           <div class="stat-num" data-target="634" data-suffix=" 亿">0</div>
-          <div class="stat-unit">元</div>
-          <div class="stat-change up">占营收 7.9%</div>
+          <div class="stat-unit">元 · 占营收 7.89%</div>
+          <div class="stat-change up">≈ 净利润的 2 倍</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">现金储备</div>
           <div class="stat-num" data-target="1678" data-suffix=" 亿">0</div>
-          <div class="stat-unit">元</div>
-          <div class="stat-change up">ESG AA</div>
+          <div class="stat-unit">元 · 资产负债率持续下降</div>
+          <div class="stat-change up">H 股闪电配售 56 亿美元</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">汽车销量</div>
           <div class="stat-num" data-target="460" data-suffix=" 万">0</div>
-          <div class="stat-unit">辆</div>
-          <div class="stat-change up">首入全球前五</div>
+          <div class="stat-unit">辆 · YoY +7.7%</div>
+          <div class="stat-change up">首入全球车企前五</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">海外销量</div>
           <div class="stat-num" data-target="105" data-suffix=" 万">0</div>
-          <div class="stat-unit">辆</div>
-          <div class="stat-change up">同比 +145%</div>
+          <div class="stat-unit">辆 · YoY +145%</div>
+          <div class="stat-change up">覆盖 119 国家与地区</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">高端品牌（仰望+腾势+方程豹）</div>
           <div class="stat-num" data-target="39.7" data-suffix="">0</div>
-          <div class="stat-unit">万辆</div>
-          <div class="stat-change up">同比 +109%</div>
+          <div class="stat-unit">万辆 · YoY +109%</div>
+          <div class="stat-change up">净利贡献 35%+</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">储能出货（2025）</div>
+          <div class="stat-label">储能系统出货（2025）</div>
           <div class="stat-num" data-target="60" data-suffix=" GWh">0</div>
-          <div class="stat-unit">全球第一</div>
-          <div class="stat-change up">市占率 13%</div>
+          <div class="stat-unit">全球第一 · 越特斯拉</div>
+          <div class="stat-change up">市占率 13%（vs Tesla 10%）</div>
         </div>
       </div>
+
+      <!-- 季度趋势 -->
+      <div class="block" style="margin-top: 40px;">
+        <div class="block-title">2025 季度走势</div>
+        <div class="block-sub">Q1 满血（净利 +100%）/ Q2 急刹车（-30%）/ Q3 触底（-32.6%）/ Q4 修复</div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>指标（亿元）</th>
+              <th class="num">Q1 2025</th>
+              <th class="num">Q2 2025</th>
+              <th class="num">Q3 2025</th>
+              <th class="num">Q4 2025</th>
+              <th class="num">全年 2025</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>营业收入</td>
+              <td class="num">1,703.6</td>
+              <td class="num">2,009.2</td>
+              <td class="num">1,949.9</td>
+              <td class="num">2,377.0</td>
+              <td class="num hi">8,039.6</td>
+            </tr>
+            <tr>
+              <td>同比</td>
+              <td class="num" style="color: var(--green);">+36.4%</td>
+              <td class="num" style="color: var(--green);">+14%</td>
+              <td class="num" style="color: var(--red);">-3.1%</td>
+              <td class="num" style="color: var(--red);">-13%</td>
+              <td class="num hi">+3.5%</td>
+            </tr>
+            <tr>
+              <td>归母净利润</td>
+              <td class="num">91.6</td>
+              <td class="num">63.5</td>
+              <td class="num">78.2</td>
+              <td class="num">93.0</td>
+              <td class="num hi">326.2</td>
+            </tr>
+            <tr>
+              <td>同比</td>
+              <td class="num" style="color: var(--green);">+100.4%</td>
+              <td class="num" style="color: var(--red);">-30.0%</td>
+              <td class="num" style="color: var(--red);">-32.6%</td>
+              <td class="num" style="color: var(--red);">-38%</td>
+              <td class="num hi">-19.0%</td>
+            </tr>
+            <tr>
+              <td>研发费用</td>
+              <td class="num">142.2</td>
+              <td class="num">167.6</td>
+              <td class="num">127.2</td>
+              <td class="num">197.0</td>
+              <td class="num hi">634.0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <a href="pages/financials.html" class="section-link">查看完整财务深度分析（三表 + 拆分）</a>
+      <p class="source">数据来源：比亚迪 2025 年度报告 / 季度财报 / 中信证券</p>
     </div>
   </section>
 
@@ -133,70 +197,147 @@
       <div class="section-head">
         <div class="section-tag">02 · 业务版图</div>
         <h2 class="section-title">六大业务构成的科技生态</h2>
-        <p class="section-sub">从"电池厂+汽车制造商"到全栈能源科技集团：电池 · 电控 · 载具 · 智能 · 能源 · 出海</p>
+        <p class="section-sub">从"电池厂+汽车制造商"到全栈能源科技集团。点开任一业务看深度拆解</p>
       </div>
 
       <div class="business-grid">
-        <div class="business-card">
-          <div class="b-icon" style="background: var(--accent);">B</div>
-          <div class="b-name">动力电池</div>
-          <div class="b-en">Power Battery</div>
-          <ul class="b-points">
-            <li>二代刀片电池 · 245 Wh/kg</li>
-            <li>10C 闪充 + 5 分钟充饱</li>
-            <li>自供 + 外供双轮驱动</li>
-          </ul>
-        </div>
-        <div class="business-card">
-          <div class="b-icon" style="background: #FF6B35;">F</div>
-          <div class="b-name">兆瓦闪充</div>
-          <div class="b-en">Flash Charging</div>
-          <ul class="b-points">
-            <li>1000V / 1000A / 1000kW</li>
-            <li>1 秒 2 公里 · 5 分钟 400 公里</li>
-            <li>2026 年底建 2 万座站</li>
-          </ul>
-        </div>
-        <div class="business-card">
+        <a href="pages/storage.html" class="business-card">
           <div class="b-icon" style="background: #06A77D;">S</div>
           <div class="b-name">储能系统</div>
           <div class="b-en">Energy Storage</div>
+          <div class="b-stats">
+            <div>
+              <div class="b-stat-num">60<span style="font-size:12px;">+ GWh</span></div>
+              <div class="b-stat-label">2025 出货</div>
+            </div>
+            <div>
+              <div class="b-stat-num">13%</div>
+              <div class="b-stat-label">全球份额</div>
+            </div>
+          </div>
           <ul class="b-points">
-            <li>2025 出货 60 GWh 全球第一</li>
-            <li>市占率 13% · 越特斯拉</li>
-            <li>覆盖 110+ 国家</li>
+            <li>全球第一 · 越特斯拉 60+ GWh</li>
+            <li>沙特电力 12.5 GWh 全球最大单</li>
+            <li>2710Ah 储能电芯 · 浩瀚系统 14.5 MWh</li>
+            <li>覆盖 110+ 国家 · 650+ 大型项目</li>
           </ul>
-        </div>
-        <div class="business-card">
-          <div class="b-icon" style="background: #6A4C93;">A</div>
-          <div class="b-name">智能驾驶</div>
-          <div class="b-en">Autonomous Driving</div>
-          <ul class="b-points">
-            <li>天神之眼 A/B/C 三档</li>
-            <li>16 亿公里/天训练数据</li>
-            <li>256 万辆装车保有量</li>
-          </ul>
-        </div>
-        <div class="business-card">
+          <div class="b-cta">查看深度拆解 →</div>
+        </a>
+
+        <a href="pages/overseas.html" class="business-card">
           <div class="b-icon" style="background: #1B998B;">G</div>
           <div class="b-name">海外业务</div>
           <div class="b-en">Global Expansion</div>
+          <div class="b-stats">
+            <div>
+              <div class="b-stat-num">105<span style="font-size:12px;"> 万</span></div>
+              <div class="b-stat-label">2025 出口</div>
+            </div>
+            <div>
+              <div class="b-stat-num">+145%</div>
+              <div class="b-stat-label">同比增长</div>
+            </div>
+          </div>
           <ul class="b-points">
-            <li>海外 105 万辆 · +145%</li>
-            <li>119 个国家与地区</li>
-            <li>泰/巴/匈 4 大海外工厂</li>
+            <li>境外营收 3107 亿 · 占比 38.6%</li>
+            <li>巴西/泰国/乌兹别克斯坦/匈牙利 4 厂</li>
+            <li>8 艘汽车滚装船 · 自有船队</li>
+            <li>119 国 · 香港/新加坡/巴西销冠</li>
           </ul>
-        </div>
-        <div class="business-card">
+          <div class="b-cta">查看深度拆解 →</div>
+        </a>
+
+        <a href="pages/battery.html" class="business-card">
+          <div class="b-icon" style="background: var(--accent);">B</div>
+          <div class="b-name">动力电池</div>
+          <div class="b-en">Power Battery</div>
+          <div class="b-stats">
+            <div>
+              <div class="b-stat-num">245<span style="font-size:12px;"> Wh/kg</span></div>
+              <div class="b-stat-label">二代刀片</div>
+            </div>
+            <div>
+              <div class="b-stat-num">1,000<span style="font-size:12px;"> km</span></div>
+              <div class="b-stat-label">续航</div>
+            </div>
+          </div>
+          <ul class="b-points">
+            <li>二代刀片 9 分钟充至 97%</li>
+            <li>零下 30°C 12 分钟充至 97%</li>
+            <li>外供多家国际主流车企</li>
+            <li>4000+ 次循环寿命</li>
+          </ul>
+          <div class="b-cta">查看深度拆解 →</div>
+        </a>
+
+        <a href="pages/adas.html" class="business-card">
+          <div class="b-icon" style="background: #6A4C93;">A</div>
+          <div class="b-name">智能驾驶</div>
+          <div class="b-en">Autonomous Driving</div>
+          <div class="b-stats">
+            <div>
+              <div class="b-stat-num">333<span style="font-size:12px;"> 万</span></div>
+              <div class="b-stat-label">保有量</div>
+            </div>
+            <div>
+              <div class="b-stat-num">2.1<span style="font-size:12px;"> 亿 km</span></div>
+              <div class="b-stat-label">日数据</div>
+            </div>
+          </div>
+          <ul class="b-points">
+            <li>天神之眼 A/B/C 三档</li>
+            <li>94.13% 激活率 · 智驾全民化</li>
+            <li>海鸥 6.99 万 配激光雷达</li>
+            <li>2026-07 全系优于 L2 新国标</li>
+          </ul>
+          <div class="b-cta">查看深度拆解 →</div>
+        </a>
+
+        <a href="pages/charging.html" class="business-card">
+          <div class="b-icon" style="background: #FF6B35;">F</div>
+          <div class="b-name">兆瓦闪充</div>
+          <div class="b-en">Flash Charging</div>
+          <div class="b-stats">
+            <div>
+              <div class="b-stat-num">1,000<span style="font-size:12px;"> kW</span></div>
+              <div class="b-stat-label">单枪功率</div>
+            </div>
+            <div>
+              <div class="b-stat-num">2<span style="font-size:12px;"> 万</span></div>
+              <div class="b-stat-label">2026 站数</div>
+            </div>
+          </div>
+          <ul class="b-points">
+            <li>1000V / 1000A / 1000kW 量产最高</li>
+            <li>1 秒 2 公里 · 5 分钟 400 公里</li>
+            <li>2026 年底建 2 万座站</li>
+            <li>1500kW 单枪全球最大</li>
+          </ul>
+          <div class="b-cta">查看深度拆解 →</div>
+        </a>
+
+        <a href="pages/premium.html" class="business-card">
           <div class="b-icon" style="background: #C1666B;">P</div>
           <div class="b-name">高端品牌</div>
           <div class="b-en">Premium Brands</div>
+          <div class="b-stats">
+            <div>
+              <div class="b-stat-num">39.7<span style="font-size:12px;"> 万</span></div>
+              <div class="b-stat-label">合计销量</div>
+            </div>
+            <div>
+              <div class="b-stat-num">+109%</div>
+              <div class="b-stat-label">同比</div>
+            </div>
+          </div>
           <ul class="b-points">
             <li>仰望 100+ 万 / 腾势 30-60 万 / 方程豹 13-40 万</li>
-            <li>U9X 全球极速 + 圈速双第一</li>
-            <li>方程豹 +316% · 钛系 10 万台</li>
+            <li>U9X 全球极速+圈速双第一</li>
+            <li>方程豹 +316% · 净利贡献 35%+</li>
+            <li>腾势 D9 12 月销冠 · 累计 20 万</li>
           </ul>
-        </div>
+          <div class="b-cta">查看深度拆解 →</div>
+        </a>
       </div>
     </div>
   </section>
@@ -206,8 +347,8 @@
     <div class="container">
       <div class="section-head">
         <div class="section-tag">03 · 核心技术</div>
-        <h2 class="section-title">五大技术支柱</h2>
-        <p class="section-sub">从芯片、电机、电池到电控 · 全链路自研 · 全栈型技术中台</p>
+        <h2 class="section-title">五大技术支柱 · 12 万研发工程师</h2>
+        <p class="section-sub">从芯片、电机、电池到电控 · 全链路自研 · 累计研发投入超 2400 亿 · 7.1 万项专利</p>
       </div>
 
       <div class="tech-grid">
@@ -227,7 +368,7 @@
           <div class="tech-num">03</div>
           <div class="tech-name">第二代刀片电池</div>
           <div class="tech-spec">245 Wh/kg</div>
-          <div class="tech-desc">2026/3 发布 · 9 分钟充饱 · 零下 30°C 仍可 12 分钟充至 97% · 循环 4000+ 次</div>
+          <div class="tech-desc">2026/3 发布 · 9 分钟充饱 · 零下 30°C 仍可 12 分钟充至 97% · 4000+ 次循环</div>
         </div>
         <div class="tech-card highlight">
           <div class="tech-num">04</div>
@@ -243,7 +384,6 @@
         </div>
       </div>
 
-      <!-- 核心成果 5 个数据 -->
       <div class="tech-highlights">
         <div class="th-item">
           <div class="th-num">5</div>
@@ -251,7 +391,7 @@
           <div class="th-sub">二代刀片电池</div>
         </div>
         <div class="th-item">
-          <div class="th-num">1000</div>
+          <div class="th-num">1,000</div>
           <div class="th-label">kW 兆瓦闪充</div>
           <div class="th-sub">1 秒 2 公里</div>
         </div>
@@ -266,21 +406,24 @@
           <div class="th-sub">满油满电 2100km</div>
         </div>
         <div class="th-item">
-          <div class="th-num">2</div>
-          <div class="th-label">亿公里/天数据</div>
-          <div class="th-sub">天神之眼训练量</div>
+          <div class="th-num">634</div>
+          <div class="th-label">亿 研发投入</div>
+          <div class="th-sub">占营收 7.89%</div>
         </div>
       </div>
+
+      <a href="pages/tech.html" class="section-link">查看技术深度：R&D 拆分 + 专利 + 路线图</a>
+      <p class="source">数据来源：比亚迪 2025 年报 / ESG 报告 / 国家科技进步奖公告</p>
     </div>
   </section>
 
-  <!-- 横向对比 -->
+  <!-- 横评对比 -->
   <section id="compare" class="section section-alt">
     <div class="container">
       <div class="section-head">
         <div class="section-tag">04 · 横评对比</div>
         <h2 class="section-title">与四家头部玩家的核心指标</h2>
-        <p class="section-sub">销量 5× 特斯拉、市值仅 1/14——结构性低估修复空间</p>
+        <p class="section-sub">销量 2.5× 特斯拉、市值仅 1/14——结构性低估修复空间</p>
       </div>
 
       <div class="compare-wrap">
@@ -346,11 +489,35 @@
             </tr>
             <tr>
               <td>智驾数据/日</td>
-              <td class="hi">2 亿 km</td>
+              <td class="hi">2.1 亿 km</td>
               <td>30+ 亿 km</td>
               <td>10+ 亿 km</td>
               <td>—</td>
               <td>—</td>
+            </tr>
+            <tr>
+              <td>研发投入</td>
+              <td class="hi">634 亿</td>
+              <td>~400 亿</td>
+              <td>~120 亿</td>
+              <td>~130 亿</td>
+              <td>95 亿</td>
+            </tr>
+            <tr>
+              <td>研发人员</td>
+              <td class="hi">12 万</td>
+              <td>~3 万</td>
+              <td>~5,000</td>
+              <td>~12,000</td>
+              <td>~7,000</td>
+            </tr>
+            <tr>
+              <td>储能业务</td>
+              <td class="hi">60 GWh 全球第一</td>
+              <td>46.7 GWh 第二</td>
+              <td>无</td>
+              <td>无</td>
+              <td>无</td>
             </tr>
           </tbody>
         </table>
@@ -360,10 +527,14 @@
         <div class="callout-icon">★</div>
         <div class="callout-text">
           <strong>关键判断：</strong>
-          销量是特斯拉 2.5 倍，海外是 1.75 倍，智驾数据是其国内数据的 5 倍以上，
+          销量是特斯拉 2.5 倍，海外是 1.75 倍，智驾保有量/储能出货量/研发人员均远超同业，
           但 PE 估值仅 1/3——<strong>结构性低估，修复空间 50-100%</strong>。
+          全球车企中唯一在"电池 + 整车 + 储能 + 智驾 + 海外"五线并行的玩家。
         </div>
       </div>
+
+      <a href="pages/compare.html" class="section-link">查看完整横评：历史趋势 + 多维度</a>
+      <p class="source">数据来源：各公司 2025 年报 / 行业研报（中信证券 / 汇丰 / 麦格理）</p>
     </div>
   </section>
 
@@ -409,13 +580,15 @@
         <div class="sotp-total-vs">当前市值 约 9,000 亿 · 隐含上涨空间 33% — 105%</div>
       </div>
 
-      <!-- 业务占比可视化 -->
       <div class="sotp-bar">
         <div class="bar-item" style="width: 45%; background: var(--accent);">汽车 45%</div>
         <div class="bar-item" style="width: 22%; background: #1B998B;">电池 22%</div>
         <div class="bar-item" style="width: 20%; background: #6A4C93;">智驾 20%</div>
         <div class="bar-item" style="width: 13%; background: #06A77D;">储能 13%</div>
       </div>
+
+      <a href="pages/sotp-model.html" class="section-link">查看估值模型：每项业务的假设 + 敏感性分析</a>
+      <p class="source">数据来源：作者测算（基于可比公司 PE 区间 + 业务收入拆分）</p>
     </div>
   </section>
 
@@ -438,8 +611,9 @@
             <li><strong>二代刀片产能爬坡</strong> · 2027 大规模释放，限制销量的产能瓶颈打开</li>
             <li><strong>海外产能爬坡</strong> · 匈/巴/泰陆续达产，轻资本高毛利</li>
             <li><strong>闪充网络生态</strong> · 2 万座站与车业务互补</li>
-            <li><strong>智驾"数据飞轮"起势</strong> · 2 亿公里/天，超越同业</li>
+            <li><strong>智驾"数据飞轮"起势</strong> · 2.1 亿公里/天，超越同业</li>
             <li><strong>高端品牌趋势明确</strong> · 贡献 35%+ 净利润</li>
+            <li><strong>储能独立价值显化</strong> · 沙特 12.5 GWh 全球第一单</li>
           </ul>
         </div>
 
@@ -454,6 +628,7 @@
             <li><strong>海外关税</strong> · 欧盟 27-48% 加征、美国 IRA · 本地化要求</li>
             <li><strong>闪充网络投入</strong> · 2 万座站需巨额投入，ROIC 需时间验证</li>
             <li><strong>智驾"体验"压力</strong> · 数据大 ≠ 体验好</li>
+            <li><strong>价格战持续</strong> · 行业 ROE 下行 · 政府补贴退坡</li>
           </ul>
         </div>
       </div>
@@ -473,17 +648,17 @@
         <div class="verdict-card">
           <div class="verdict-num">01</div>
           <div class="verdict-title">估值逻辑</div>
-          <div class="verdict-text">现价对应 PE 25-30×，不反映"涵盖储能 + 智驾 + 海外"的三重趋势报价</div>
+          <div class="verdict-text">现价对应 PE 25-30×，不反映"涵盖储能 + 智驾 + 海外"的三重趋势报价。SOTP 估值为当前市值的 1.3-2 倍</div>
         </div>
         <div class="verdict-card">
           <div class="verdict-num">02</div>
           <div class="verdict-title">成长逻辑</div>
-          <div class="verdict-text">全球车企销量预计 2026·512 万 / 2027·580 万</div>
+          <div class="verdict-text">东吴证券预计 2026 销量 512 万（+11%），海外 150-160 万（+44-53%）。员工持股目标 2027 营收破万亿</div>
         </div>
         <div class="verdict-card">
           <div class="verdict-num">03</div>
           <div class="verdict-title">护城河</div>
-          <div class="verdict-text">"闪充 + 高压 + 高效电机 + 二代刀片 + 智驾算法 + CTS 储能"全链路自研</div>
+          <div class="verdict-text">"闪充 + 高压 + 高效电机 + 二代刀片 + 智驾算法 + CTS 储能"全链路自研。研发 634 亿，5 项国家科技进步奖</div>
         </div>
       </div>
 
@@ -501,7 +676,7 @@
     </div>
   </section>
 
-  <!-- 最新更新日志 -->
+  <!-- 最新更新 -->
   <section id="updates" class="section section-alt">
     <div class="container">
       <div class="section-head">
@@ -512,8 +687,22 @@
         <div class="timeline-item">
           <div class="tl-date">2026-07</div>
           <div class="tl-content">
-            <div class="tl-title">深度分析报告 v1.0 发布</div>
-            <div class="tl-desc">整合财务、技术、储能、智驾、出海、SOTP 估值六大模块</div>
+            <div class="tl-title">深度分析报告 v2.0 发布 · 8 模块细化 + 二级页</div>
+            <div class="tl-desc">整合财务 / 6 业务 / 技术 / 估值 / 对比 / 风险 / 投资观点 + 7 个二级页深度内容</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-date">2026-07</div>
+          <div class="tl-content">
+            <div class="tl-title">天神之眼 5 项国家科技进步奖</div>
+            <div class="tl-desc">2025 年度评出 133 项二等奖，比亚迪一家拿下 5 项（占 4%）</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-date">2026-05</div>
+          <div class="tl-content">
+            <div class="tl-title">智驾保有量 299 万 · 海鸥 6.99 万 配激光雷达</div>
+            <div class="tl-desc">天神之眼日数据 1.9 亿公里 · 首款 A00 级配激光雷达</div>
           </div>
         </div>
         <div class="timeline-item">
@@ -527,21 +716,21 @@
           <div class="tl-date">2026-03</div>
           <div class="tl-content">
             <div class="tl-title">第二代刀片电池 + 兆瓦闪充技术发布</div>
-            <div class="tl-desc">9 分钟充饱 · 零下 30°C 仍可 12 分钟充至 97%</div>
+            <div class="tl-desc">9 分钟充饱 · 零下 30°C 仍可 12 分钟充至 97% · 1500kW 单枪</div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="tl-date">2026-01</div>
+          <div class="tl-date">2026-03</div>
           <div class="tl-content">
-            <div class="tl-title">天神之眼 5.0 发布</div>
-            <div class="tl-desc">强化学习 + 闭环训练 + 集成最新 AI 大模型</div>
+            <div class="tl-title">2025 全年财报：营收 8040 亿 · 储能 60 GWh 全球第一</div>
+            <div class="tl-desc">天神之眼保有量 256 万 · 日数据 1.6 亿公里 · 海外销量 105 万 (+145%)</div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="tl-date">2025-12</div>
+          <div class="tl-date">2025-09</div>
           <div class="tl-content">
-            <div class="tl-title">全年财报：营收 8040 亿，储能出货 60 GWh 全球第一</div>
-            <div class="tl-desc">天神之眼车型保有量突破 256 万辆 · 日数据 1.6 亿公里</div>
+            <div class="tl-title">14.5 MWh 浩瀚储能系统 + GC Flux PCS</div>
+            <div class="tl-desc">沙特电力 12.5 GWh 全球最大单 · 2710Ah 储能电芯</div>
           </div>
         </div>
         <div class="timeline-item">
@@ -560,38 +749,45 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <div class="footer-brand">BYD · 深度分析</div>
-          <p class="footer-desc">本报告从电池厂到科技巨头的转型视角，对比亚迪 6 大业务、5 大技术、4 业务 SOTP 估值进行系统梳理。数据基于公开披露的年报、季报、产销快报、第三方研报等。</p>
+          <div class="footer-brand">BYD · 深度分析 v2.0</div>
+          <p class="footer-desc">本报告从电池厂到科技巨头的转型视角，对比亚迪 6 大业务、5 大技术、4 业务 SOTP 估值进行系统梳理。8 大模块 + 7 个二级页 + 80+ 数据指标 + 20+ 数据来源，全部基于公开披露的年报、季报、产销快报、第三方研报等。</p>
         </div>
         <div class="footer-col">
           <div class="footer-title">数据来源</div>
           <ul class="footer-list">
-            <li>比亚迪 2025 年度报告</li>
-            <li>InfoLink 储能出货榜</li>
+            <li>比亚迪 2025 年度报告 / 季度财报</li>
+            <li>InfoLink / Benchmark 储能出货榜</li>
             <li>SNE Research 电池数据</li>
             <li>中信证券 / 汇丰研究 / 麦格理研报</li>
+            <li>东吴证券 / 国家科技进步奖公告</li>
             <li>产销快报（实时）</li>
           </ul>
         </div>
         <div class="footer-col">
-          <div class="footer-title">报告说明</div>
+          <div class="footer-title">二级页面</div>
           <ul class="footer-list">
-            <li>仅作为价值投资分析参考</li>
-            <li>不构成任何投资建议</li>
-            <li>盈亏由投资者自行承担</li>
-            <li>数据截止 2026 年 Q1</li>
+            <li><a href="pages/financials.html" style="color: rgba(255,255,255,0.5);">财务深度（三表 + 拆分）</a></li>
+            <li><a href="pages/battery.html" style="color: rgba(255,255,255,0.5);">动力电池详情</a></li>
+            <li><a href="pages/storage.html" style="color: rgba(255,255,255,0.5);">储能业务详情</a></li>
+            <li><a href="pages/overseas.html" style="color: rgba(255,255,255,0.5);">海外业务详情</a></li>
+            <li><a href="pages/adas.html" style="color: rgba(255,255,255,0.5);">智能驾驶详情</a></li>
+            <li><a href="pages/charging.html" style="color: rgba(255,255,255,0.5);">兆瓦闪充详情</a></li>
+            <li><a href="pages/premium.html" style="color: rgba(255,255,255,0.5);">高端品牌详情</a></li>
+            <li><a href="pages/sotp-model.html" style="color: rgba(255,255,255,0.5);">SOTP 估值模型</a></li>
+            <li><a href="pages/tech.html" style="color: rgba(255,255,255,0.5);">技术深度</a></li>
+            <li><a href="pages/compare.html" style="color: rgba(255,255,255,0.5);">横评对比</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 BYD Deep Dive Report · 仅供研究使用</span>
-        <span>by Mavis · Powered by 30 pages of analysis</span>
+        <span>© 2026 BYD Deep Dive Report · 仅供研究使用 · v2.0</span>
+        <span>by Mavis · Powered by 30 pages + 7 detail pages</span>
       </div>
     </div>
   </footer>
 
   <button class="back-top" aria-label="back to top">↑</button>
 
-  <script src="script.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>
